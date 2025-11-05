@@ -1,0 +1,5 @@
+{
+  "name": "Retro AI Website Builder",
+  "description": "A chatbot-assisted tool for college students to create personal, retro desktop-themed websites. Users fill out simple forms for sections like 'About', 'Projects', and 'Gallery', and the app generates a nostalgic, interactive personal page.",
+  "requestFramePermissions": []
+}
